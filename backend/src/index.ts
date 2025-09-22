@@ -20,7 +20,7 @@ const app = express();
 const port = process.env.PORT || 12000;
 app.use(
   cors({ 
-    origin: ["http://localhost:5173", "http://localhost:5174", "https://sthaannix-real-estate2-sand.vercel.app","https://sthaannix-real-estate2-7q9v.vercel.app"],
+    origin: ["http://localhost:5173", "http://localhost:5174", "https://real-e-state-trnf.vercel.app","https://real-e-state-trnf-guvm.vercel.app"],
     credentials:true, 
     methods: ["GET", "POST", "PUT", "DELETE", "PATCH"],
     allowedHeaders: ["Content-Type", "Authorization"], 
